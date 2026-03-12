@@ -1,0 +1,92 @@
+body {
+  font-family: Tahoma, sans-serif;
+  font-size: 16px;
+  padding: 10px;
+  max-width: 1200px;
+  margin: 0 auto;
+  background-color: lightgreen;
+}
+
+h1 {
+  font-size: 1.5em;
+  margin-top: 0;
+}
+
+main {
+  background: white;
+  padding: 20px;
+}
+
+.info-box {
+  background-color: lightyellow;
+  padding: 10px;
+  margin-top: 10px;
+  font-size: 0.9em;
+}
+
+.img-mobile,
+.img-tablet,
+.img-desktop {
+  display: block;
+  height: 100px;
+  margin: 20px auto;
+}
+
+.img-tablet,
+.img-desktop {
+  display: none;
+}
+
+aside {
+  background: white;
+  padding: 20px;
+  display: none;
+}
+
+/* === TABLET === */
+@media (min-width: 768px) {
+  body {
+    background-color: lightblue;
+  }
+
+  h1 {
+    font-size: 2em;
+  }
+
+  .img-mobile {
+    display: none;
+  }
+
+  .img-tablet {
+    display: block;
+  }
+}
+
+/* === DESKTOP === */
+@media (min-width: 992px) {
+  body {
+    background-color: purple;
+  }
+
+  h1 {
+    font-size: 2.5em;
+  }
+
+  .img-tablet {
+    display: none;
+  }
+
+  .img-desktop {
+    display: block;
+  }
+
+  aside {
+    display: block;
+    float: right;
+    width: 26%;
+  }
+
+  main {
+    width: 62%;
+  }
+}
